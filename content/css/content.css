@@ -1,0 +1,12 @@
+#my-button {
+    background-image: url('../images/image_Subtitle-512.webp');
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    margin: auto;
+    position: relative;
+    top: -12px;
+    display: inline-block;
+    margin-left: 10px;
+    margin-right: 10px;
+}

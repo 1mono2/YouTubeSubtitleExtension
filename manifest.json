@@ -1,0 +1,35 @@
+{
+    "manifest_version": 3,
+    "name": "My YouTube Subtitle Extension",
+    "description": "Add custom subtitles to YouTube videos",
+    "version": "1.0",
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "background": {
+        "service_worker": "./js/background.js"
+    },
+    "host_permissions": [
+        "*://*.youtube.com/watch*",
+        "*://*.youtube.com/shorts*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.youtube.com/watch*",
+                "*://*.youtube.com/shorts*"
+            ],
+            "js": [
+                "./content/js/content.js"
+            ],
+            "css": [
+                "./content/css/content.css"
+            ]
+        }
+    ],
+    "permissions": [
+        "storage",
+        "declarativeNetRequest",
+        "activeTab"
+    ]
+}
